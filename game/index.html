@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunpetal Acres — a tiny gardening game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <h1>Sunpetal Acres</h1>
+  <div id="calendar" aria-label="Season calendar">
+    <div class="season" id="season-spring">Spring</div>
+    <div class="season" id="season-summer">Summer</div>
+    <div class="season" id="season-autumn">Autumn</div>
+    <div class="season" id="season-winter">Winter</div>
+    <div id="daylabel">Year 1 · Day 1 of 7</div>
+    <div id="daybar"><div id="dayfill"></div></div>
+  </div>
+  <div id="coins">Coins: <span id="coinvalue">40</span></div>
+  <button id="endday" type="button">End Day (Space)</button>
+</header>
+<main>
+  <canvas id="garden" width="860" height="560"></canvas>
+  <aside id="panel">
+    <section id="tools">
+      <h2>Tools</h2>
+      <button id="tool-plant" class="tool" type="button">Seed Pouch (1–4)</button>
+      <button id="tool-water" class="tool" type="button">Watering Can (W)</button>
+      <button id="tool-harvest" class="tool" type="button">Harvest Basket (H)</button>
+    </section>
+    <section id="seeds">
+      <h2>Seed Inventory</h2>
+      <div id="seedlist"></div>
+    </section>
+    <section id="basket">
+      <h2>Harvest Basket</h2>
+      <div id="harvestlist"></div>
+      <button id="sellall" type="button">Sell All (S)</button>
+    </section>
+    <section id="shop">
+      <h2>Seed Shop</h2>
+      <div id="shoplist"></div>
+    </section>
+  </aside>
+</main>
+<footer>
+  <p id="message">Welcome to Sunpetal Acres! Pick a seed, click a bed to plant, then water it.</p>
+  <p id="help">Mouse: click a bed to use the selected tool · Keys 1–4 choose seed · W watering can · H harvest · Space end day · S sell harvest. Crops grow on watered soil; each crop loves one season and grows faster then.</p>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

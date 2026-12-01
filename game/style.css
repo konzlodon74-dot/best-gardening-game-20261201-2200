@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: Georgia, 'Times New Roman', serif;
+  background: #2e4a2a; color: #fdf6e3;
+}
+#topbar {
+  display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+  padding: 10px 16px; background: #22381f; border-bottom: 3px solid #d9a441;
+}
+#topbar h1 { margin: 0; font-size: 28px; color: #ffd97a; letter-spacing: 1px; }
+#calendar { display: flex; align-items: center; gap: 6px; }
+.season {
+  padding: 5px 12px; border-radius: 14px; font-size: 15px; font-weight: bold;
+  background: #3a5a35; color: #cfe3c0; border: 2px solid transparent;
+}
+.season.now { background: #ffd97a; color: #4a3410; border-color: #fff3c4; }
+#daylabel { font-size: 15px; margin-left: 6px; }
+#daybar { width: 110px; height: 10px; background: #16260f; border-radius: 5px; overflow: hidden; }
+#dayfill { height: 100%; width: 0%; background: #8fd14f; }
+#coins { font-size: 19px; font-weight: bold; color: #ffd97a; }
+button {
+  font-family: inherit; font-size: 15px; cursor: pointer;
+  background: #d9a441; color: #33240a; border: 2px solid #8a6420;
+  border-radius: 8px; padding: 7px 12px; font-weight: bold;
+}
+button:hover { background: #f0bc55; }
+main { display: flex; gap: 14px; padding: 14px 16px; align-items: flex-start; }
+#garden { background: #87b95e; border: 4px solid #6b4a26; border-radius: 10px; }
+#panel { width: 330px; display: flex; flex-direction: column; gap: 12px; }
+#panel section {
+  background: #fdf6e3; color: #3a2c14; border-radius: 10px; padding: 10px 12px;
+  border: 2px solid #d9a441;
+}
+#panel h2 { margin: 0 0 8px; font-size: 17px; color: #5a3d12; }
+.tool { display: block; width: 100%; margin: 4px 0; text-align: left; background: #efe3c2; }
+.tool.active { background: #8fd14f; border-color: #4c7a26; }
+.row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 4px 6px; border-radius: 6px; font-size: 15px;
+}
+.row.selected { background: #ffe9a8; outline: 2px solid #d9a441; }
+.row .fav { color: #b06f00; font-weight: bold; }
+.row button { padding: 3px 9px; font-size: 13px; }
+#sellall { width: 100%; margin-top: 6px; }
+footer { padding: 0 16px 14px; }
+#message { font-size: 17px; color: #ffe9a8; margin: 4px 0; min-height: 22px; }
+#help { font-size: 13px; color: #cfe3c0; margin: 2px 0; }
